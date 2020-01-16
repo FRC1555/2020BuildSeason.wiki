@@ -1,0 +1,16 @@
+Hyperlink all the items to our document on how to use that item. Each document should include reference links where applicable.
+
+Motor Controllers
+* Talon SRX
+* Victor SPX
+* Spark
+* Spark MAX
+* Digilent DMC 60
+
+Sensors
+* REV Color Sensor
+* Analog Devices FRC Gyro
+* AndyMark Photoelectric Sensor, RightSight
+* fc-JD-8222 (Encoder?)
+* 873M-D18AV300-D4 Ultrasonic Sensor, Rockwell Automation
+* MB 1013-000 Ultrasonic Sensor
