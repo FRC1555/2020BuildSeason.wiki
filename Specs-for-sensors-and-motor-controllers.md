@@ -9,7 +9,7 @@ Motor Controllers
 
 Sensors
 * [REV Color Sensor](https://github.com/FRC1555/2020BuildSeason/wiki/Rev-Robotics-Color-Sensor-V3)
-* Analog Devices FRC Gyro
+* [ADXRS450 Gyro Sensor](https://github.com/FRC1555/2020BuildSeason/wiki/ADXRS450-Gyro-Board)
 * AndyMark Photoelectric Sensor, RightSight
 * fc-JD-8222 (Encoder?)
 * 873M-D18AV300-D4 Ultrasonic Sensor, Rockwell Automation
