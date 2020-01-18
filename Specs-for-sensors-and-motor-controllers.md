@@ -8,7 +8,7 @@ Motor Controllers
 * Digilent DMC 60
 
 Sensors
-* REV Color Sensor
+* [REV Color Sensor](https://github.com/FRC1555/2020BuildSeason/wiki/Rev-Robotics-Color-Sensor-V3)
 * Analog Devices FRC Gyro
 * AndyMark Photoelectric Sensor, RightSight
 * fc-JD-8222 (Encoder?)
