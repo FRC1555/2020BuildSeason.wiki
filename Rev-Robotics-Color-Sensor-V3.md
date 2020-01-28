@@ -11,4 +11,4 @@ This sensor detects the RGB(Red, Green, Blue) values of a target that it is hove
 The sensor is plugged into the I2C port on the roboRIO. Make sure that the ground cable is positioned correctly on the roboRIO. 
 [Sensor Specifications Page](http://www.revrobotics.com/rev-31-1557/) 
 
-[Documentation ](http://www.revrobotics.com/content/sw/color-sensor-v3/sdk/docs/javadoc/com/revrobotics/ColorSensorV3.html)
+[Documentation ](https://github.com/REVrobotics/Color-Sensor-v3-Examples)
