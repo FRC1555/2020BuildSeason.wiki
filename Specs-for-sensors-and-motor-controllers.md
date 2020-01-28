@@ -14,3 +14,4 @@ Sensors
 * fc-JD-8222 (Encoder?)
 * 873M-D18AV300-D4 Ultrasonic Sensor, Rockwell Automation
 * MB 1013-000 Ultrasonic Sensor
+navX MXP
